@@ -1,8 +1,0 @@
-Documentation/node_modules/
-node_modules/
-scratch/**
-
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
