@@ -1,17 +1,7 @@
-# Research and Desire documentation (retired)
+# Research and Desire documentation
 
-This repository is retained for history only. It no longer contains documentation source, deployment configuration, or synchronization automation.
+`content/` contains the same Fumadocs content as [simple-docs](https://github.com/researchanddesire/simple-docs).
 
-The active documentation is built with Fumadocs from the private [`researchanddesire/rad-app`](https://github.com/researchanddesire/rad-app) monorepo. Public contributions belong in the content mirrors:
+The source is the original MkDocs documentation at simple-docs commit `251004fd3f6dc040cc49d38b580d591ed1817ed7`. Pages use `.mdx`, required frontmatter, and compatible callout, tab, and image syntax. `meta.json` files carry the original navigation labels and order. The original wording and image files are preserved.
 
-- [User Guides](https://github.com/researchanddesire/simple-docs)
-- [Open Hardware Assembly Instructions](https://github.com/researchanddesire/assembly-docs)
-- [Developer Docs](https://github.com/researchanddesire/dev-docs)
-
-Published sites:
-
-- [User Guides](https://docs.researchanddesire.com)
-- [Open Hardware Assembly Instructions](https://ohai.researchanddesire.com)
-- [Developer Docs](https://dev.researchanddesire.com)
-
-Historical files remain available through this repository's Git history.
+This repository contains content only. The Fumadocs application lives in [rad-app](https://github.com/researchanddesire/rad-app); no deployment or synchronization automation is configured here.
